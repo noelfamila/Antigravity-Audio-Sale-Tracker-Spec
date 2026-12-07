@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-06T13:50:46+09:00",
-  "upcoming_sale_notice": "Amazonブラックフライデー2026が開催中です（開催期間: 2026年11月30日0:00〜12月7日23:59）。多くのオーディオ製品やハイエンド機器がセール対象となっています。",
-  "upcoming_sale_url": "https://www.amazon.co.jp/b?node=2512396051",
+  "updated_at": "2026-12-07T14:11:47+09:00",
+  "upcoming_sale_notice": "Amazonブラックフライデーが2026年12月7日23時59分まで開催中。年内最後のビッグセールとなり、オーディオ機器や周辺アクセサリがお得に提供されています。",
+  "upcoming_sale_url": "https://av.watch.impress.co.jp/docs/news/2162472.html",
   "items": [
+    {
+      "id": "ibasso-dc-elite",
+      "brand": "iBasso Audio",
+      "product_name": "DC-Elite",
+      "category": "portable_dac_amp",
+      "specs_summary": "ROHM製フラッグシップDACチップ「BD34301EKV」を搭載した、航空宇宙グレードチタン筐体のポータブルUSB DAC/AMP（3.5mm/4.4mm出力対応）。",
+      "regular_price_jpy": 73260,
+      "sale_price_jpy": 68260,
+      "discount_rate": "7%OFF",
+      "sale_name": "タイムセール",
+      "product_url": "https://www.amazon.co.jp/dp/B0CNPRL9KJ",
+      "source_url": "https://av.watch.impress.co.jp/docs/news/2162472.html",
+      "detected_date": "2026-12-07"
+    },
     {
       "id": "shanling-hw600",
       "brand": "SHANLING",
